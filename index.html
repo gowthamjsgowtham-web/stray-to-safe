@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#174b3b">
+<title>Stray To Safe | Rescue • Care • Adopt</title>
+<meta name="description" content="Report stray animals, find local help and support adoption through Stray To Safe.">
+<link rel="preconnect" href="https://unpkg.com"><link rel="preconnect" href="https://server.arcgisonline.com">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><a class="logo" href="#home"><span class="paw">🐾</span><span>STRAY <b>TO SAFE</b><small>RESCUE · CARE · ADOPT</small></span></a>
+<button class="menu" id="menu" aria-label="Open menu">☰</button><nav id="nav"><a href="#home">Home</a><a href="#map-section">Rescue Map</a><a href="#adoption">Adoption</a><a href="#how">How it works</a><a href="#contact">Contact</a></nav><a class="call" href="tel:7826932033">☎ 78269 32033</a></header>
+<main>
+<section class="hero" id="home"><div class="hero-text"><span class="kicker">A safer world for every paw</span><h1>Every stray deserves<br><em>a safe place.</em></h1><p>Spot an animal in need? Pin its location, share a photo and help your community connect with care and adoption support.</p><div class="actions"><a class="btn primary" href="#map-section">Explore rescue map <b>→</b></a><a class="btn pale" href="#adoption">Adoption support</a></div><div class="promise">💚 Compassion begins with one small action.</div></div>
+<div class="hero-visual"><div class="halo"></div><div class="leaf leaf1">✦</div><div class="animal-art"><span>🐕</span><span>🐈</span></div><div class="bubble b1">A home full of love</div><div class="bubble b2">Rescue · Care · Adopt</div></div></section>
+<section class="quickfacts"><div>🐕 <span>Report animals in need</span></div><div>📍 <span>Pin a rescue location</span></div><div>🏡 <span>Find adoption support</span></div><div>🤝 <span>Help your community</span></div></section>
+<section class="section" id="map-section"><div class="section-head"><div><span class="kicker">Community rescue network</span><h2>Find help on the map</h2><p>Satellite imagery is the only map layer. Allow location access to center the map on your current position.</p></div><button class="btn outline" id="locate">◎ Use my live location</button></div>
+<div class="status" id="status" role="status">Requesting location permission…</div><div class="map-frame"><div id="map" aria-label="Satellite rescue map"></div></div><div class="legend"><span><i class="dot you"></i>Your live location</span><span><i class="dot animal"></i>Animal report</span><span>Tap anywhere on the satellite map to report an animal.</span></div></section>
+<section class="adoption" id="adoption"><div class="section-head"><div><span class="kicker">Trusted adoption support in Tamil Nadu</span><h2>Help an animal find a home</h2><p>Connect with Blue Cross of India for adoption and fostering information, and check their current process directly.</p></div><div class="heart-art">💚🐾</div></div>
+<div class="bluecross-card"><div class="bc-mark">BCI</div><div class="bc-copy"><span class="tag">TAMIL NADU · CHENNAI</span><h3>Blue Cross of India</h3><p>Blue Cross of India provides animal rescue, shelter, adoption and fostering support. Visit its official adoption page to learn about animals and the adoption process.</p><div class="bc-actions"><a class="btn primary" href="https://bluecrossofindia.org/Adopt-Foster.html" target="_blank" rel="noopener">Visit adoption & fostering page ↗</a><a class="btn outline" href="https://platform.bluecrossofindia.org/" target="_blank" rel="noopener">Blue Cross service portal ↗</a></div></div><div class="bc-illustration">🐶<br>🏡<br>🐱</div></div>
+<p class="note">Blue Cross of India is based in Chennai, Tamil Nadu. Adoption availability, eligibility and arrangements are confirmed by Blue Cross directly; Stray To Safe is not affiliated with or an agent of Blue Cross.</p></section>
+<section class="how section" id="how"><div class="center"><span class="kicker">Simple steps, real impact</span><h2>How Stray To Safe works</h2></div><div class="steps"><article><b>01</b><h3>Spot an animal</h3><p>See a stray animal that needs food, care, rescue or a home.</p></article><article><b>02</b><h3>Pin the location</h3><p>Use your GPS location or tap its location on the satellite map.</p></article><article><b>03</b><h3>Share the report</h3><p>Add animal details and a photo, then contact the team for support.</p></article></div></section>
+<section class="contact" id="contact"><div><span class="kicker">Let's make a difference together</span><h2>Be a voice for the voiceless.</h2><p>For Stray To Safe project enquiries and community support:</p></div><a class="phone" href="tel:7826932033">☎ 7826932033</a><a class="btn pale" href="https://wa.me/917826932033" target="_blank" rel="noopener">WhatsApp us ↗</a></section>
+</main><footer><a class="logo footer-logo" href="#home"><span class="paw">🐾</span><span>STRAY <b>TO SAFE</b><small>RESCUE · CARE · ADOPT</small></span></a><p>Made with care for animals and the people who help them.</p><small>Satellite imagery © Esri and its imagery providers.</small></footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script src="app.js"></script>
+</body></html>
